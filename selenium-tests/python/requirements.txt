@@ -1,0 +1,2 @@
+pytest>=9,<10
+selenium>=4.38,<5

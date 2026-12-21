@@ -1,0 +1,28 @@
+{
+  "$comment": "Embedded test-support configuration. Relative paths use the selected project root. Supports Python, Maven, JavaScript, and dotnet test suites. See TEST-EXECUTION-GUIDE.md for spec-driven mapping.",
+  "$exclude_paths_reason": "No project-specific test paths are excluded.",
+  "output_dir": "Test-Execution-Logs",
+  "specs_dir": "specs",
+  "spec_dir_pattern": "^(?P<id>\\d{4}-\\d{3}(?:\\.\\d+)?)-[\\w.-]+$",
+  "spec_file": "spec.md",
+  "spec_tasks_file": "tasks.md",
+  "spec_id_field": "id",
+  "spec_status_field": "status",
+  "spec_title_field": "title",
+  "spec_id_pattern": "\\d{4}-\\d{3}(?:\\.\\d+)?",
+  "story_heading_pattern": "^#{2,4}\\s+(?P<id>(?:[A-Z][A-Z0-9]*-)*US-?\\d+)\\s*[:\\u2013\\u2014-]\\s*(?P<title>.+?)\\s*(?:\\(P\\d+\\))?\\s*$",
+  "story_token_pattern": "(?<![A-Za-z0-9])(?P<id>(?:[A-Z][A-Z0-9]*-)*US-?0*\\d+)(?![0-9])",
+  "default_groups": ["browser"],
+  "unmapped_spec_id": "UNMAPPED",
+  "unmapped_spec_name": "Unmapped (no spec)",
+  "pre_implementation_statuses": ["draft", "defining", "planning", "ready"],
+  "exclude_paths": [],
+  "spec_overrides": [],
+  "story_overrides": [],
+  "group_overrides": [
+    { "match": "selenium-maven-*-test", "group": "browser" }
+  ],
+  "runner_args": [],
+  "suite_env": [],
+  "type_rules": []
+}
