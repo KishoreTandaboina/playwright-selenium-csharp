@@ -8,3 +8,10 @@ node_modules/
 /playwright/.auth/
 /selenium-tests/dotnet/bin/
 /selenium-tests/dotnet/obj/
+
+# Java build output
+/selenium-tests/java/target/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
